@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 518" width="900" height="518" role="img" aria-label="Applocker: Lock Gallery Photo system overview" font-family="Helvetica, Arial, sans-serif">
+<rect width="900" height="518" rx="16" fill="#0f172a"/>
+<rect x="24" y="24" width="852" height="92" rx="12" fill="#1e293b" stroke="#334155"/>
+<text x="40" y="48" fill="#94a3b8" font-size="13" font-weight="bold">Screens</text>
+<rect x="40.0" y="60" width="196.0" height="42" rx="8" fill="#0f172a" stroke="#38bdf8"/>
+<text x="138.0" y="86" fill="#e2e8f0" font-size="13" text-anchor="middle">App lock</text>
+<rect x="248.0" y="60" width="196.0" height="42" rx="8" fill="#0f172a" stroke="#38bdf8"/>
+<text x="346.0" y="86" fill="#e2e8f0" font-size="13" text-anchor="middle">Vault</text>
+<rect x="456.0" y="60" width="196.0" height="42" rx="8" fill="#0f172a" stroke="#38bdf8"/>
+<text x="554.0" y="86" fill="#e2e8f0" font-size="13" text-anchor="middle">Recovery</text>
+<rect x="664.0" y="60" width="196.0" height="42" rx="8" fill="#0f172a" stroke="#38bdf8"/>
+<text x="762.0" y="86" fill="#e2e8f0" font-size="13" text-anchor="middle">Settings</text>
+<path d="M450.0 120 v22 m-6 -6 l6 8 l6 -8" stroke="#38bdf8" stroke-width="2" fill="none"/>
+<rect x="24" y="150" width="852" height="92" rx="12" fill="#1e293b" stroke="#334155"/>
+<text x="40" y="174" fill="#94a3b8" font-size="13" font-weight="bold">App services</text>
+<rect x="40.0" y="186" width="265.3" height="42" rx="8" fill="#0f172a" stroke="#38bdf8"/>
+<text x="172.7" y="212" fill="#e2e8f0" font-size="13" text-anchor="middle">Lock guard</text>
+<rect x="317.3" y="186" width="265.3" height="42" rx="8" fill="#0f172a" stroke="#38bdf8"/>
+<text x="450.0" y="212" fill="#e2e8f0" font-size="13" text-anchor="middle">Credential store</text>
+<rect x="594.7" y="186" width="265.3" height="42" rx="8" fill="#0f172a" stroke="#38bdf8"/>
+<text x="727.3" y="212" fill="#e2e8f0" font-size="13" text-anchor="middle">Media import</text>
+<path d="M450.0 246 v22 m-6 -6 l6 8 l6 -8" stroke="#38bdf8" stroke-width="2" fill="none"/>
+<rect x="24" y="276" width="852" height="92" rx="12" fill="#1e293b" stroke="#334155"/>
+<text x="40" y="300" fill="#94a3b8" font-size="13" font-weight="bold">Android</text>
+<rect x="40.0" y="312" width="265.3" height="42" rx="8" fill="#0f172a" stroke="#38bdf8"/>
+<text x="172.7" y="338" fill="#e2e8f0" font-size="13" text-anchor="middle">Lock service</text>
+<rect x="317.3" y="312" width="265.3" height="42" rx="8" fill="#0f172a" stroke="#38bdf8"/>
+<text x="450.0" y="338" fill="#e2e8f0" font-size="13" text-anchor="middle">Boot receiver</text>
+<rect x="594.7" y="312" width="265.3" height="42" rx="8" fill="#0f172a" stroke="#38bdf8"/>
+<text x="727.3" y="338" fill="#e2e8f0" font-size="13" text-anchor="middle">Biometrics</text>
+<path d="M450.0 372 v22 m-6 -6 l6 8 l6 -8" stroke="#38bdf8" stroke-width="2" fill="none"/>
+<rect x="24" y="402" width="852" height="92" rx="12" fill="#1e293b" stroke="#334155"/>
+<text x="40" y="426" fill="#94a3b8" font-size="13" font-weight="bold">Cloud</text>
+<rect x="40.0" y="438" width="404.0" height="42" rx="8" fill="#0f172a" stroke="#38bdf8"/>
+<text x="242.0" y="464" fill="#e2e8f0" font-size="13" text-anchor="middle">Firebase</text>
+<rect x="456.0" y="438" width="404.0" height="42" rx="8" fill="#0f172a" stroke="#38bdf8"/>
+<text x="658.0" y="464" fill="#e2e8f0" font-size="13" text-anchor="middle">Crash reporting</text>
+</svg>
